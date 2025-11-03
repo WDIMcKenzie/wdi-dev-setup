@@ -1,0 +1,32 @@
+{
+  "name": "@project/monorepo",
+  "version": "1.0.0",
+  "description": "Project description",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean",
+    "type-check": "turbo run type-check",
+    "start": "./scripts/start.sh",
+    "stop": "./scripts/stop.sh"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "turbo": "^1.13.4"
+  },
+  "packageManager": "pnpm@8.15.4",
+  "engines": {
+    "node": ">=20.11.1",
+    "pnpm": ">=8.15.4"
+  }
+}
+
